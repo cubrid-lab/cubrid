@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+language: en-US
+inheritance: true
+early_access: false
+tone_instructions: "Be concise and evidence-based. Prioritize correctness, security, compatibility and regressions; distinguish optional suggestions."
+reviews:
+  profile: chill
+  auto_approvals:
+    enabled: false
+    allow_author_approval: false
+  high_level_summary_in_walkthrough: true
+  poem: false
+  in_progress_fortune: false
+  auto_review:
+    enabled: true
+    auto_incremental_review: true
+    auto_pause_after_reviewed_commits: 0
+    drafts: false
+  path_instructions:
+    - path: "**/*"
+      instructions: |
+        Follow local AGENTS.md and CONTRIBUTING.md. Preserve local review, CI and release requirements.
+        AI review is advisory; never count it as independent approval or executed-test evidence.
+        Review C/C++17 engine and Java PL changes for memory and thread safety, transaction recovery, SQL and CAS compatibility, authentication, performance regressions and test evidence.
+        Preserve engine ticket-prefixed PR titles, CLA and upstream CI rules. This configuration is for the lab fork only.
